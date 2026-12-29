@@ -1,6 +1,13 @@
-# 📦 Bodhi Sovereign Node: `review`
-> **Vai trò:** Trạm Rà Soát Toàn Cảnh Repo, Đối Chiếu Lệnh Workflow & Ngăn Chặn Lỗi Lệch Pha
+# 🧐 BODHI REVIEW v2.0 — TRẠM RÀ SOÁT LỆCH PHA WORKFLOW & CHUẨN KHÓA CỨNG
 
-- **Hạ tầng:** Python 3.14 & Actions Setup v7.
-- **Mẫu số chung container:** `python:3.14-slim`.
-- **Nguyên tắc:** Đơn giản, rành mạch, kết nối liên hoàn trong hệ sinh thái.
+> **Hợp đồng:** `bodhi.review.v2` | **Kỷ nguyên:** `#1` | **Cập nhật:** `2026-12-29 00:53 UTC` | **Phán quyết:** **🟡 WARN_STANDARD_DRIFT**
+> **Repo kiểm định:** [`100048777766367/retina`](https://github.com/100048777766367/retina) (`@19c15ba`)
+
+### Lỗi Nghiêm Trọng (`0`)
+- 🟢 Không có lỗi nghiêm trọng
+
+### Cảnh Báo Chuẩn Hóa (`4`)
+- 🟡 retina_lifecycle.yml: uses `git pull --rebase` (risk of JSON merge conflicts; prefer fast-forward reset).
+- 🟡 retina_lifecycle.yml: missing `concurrency:` group lock.
+- 🟡 Missing contract.json (legacy node or uncontracted).
+- 🟡 Missing .gitignore.
