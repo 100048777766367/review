@@ -1,7 +1,7 @@
 # 🧐 BODHI REVIEW v2.0 — TRẠM RÀ SOÁT LỆCH PHA WORKFLOW & CHUẨN KHÓA CỨNG
 
-> **Hợp đồng:** `bodhi.review.v2` | **Kỷ nguyên:** `#4` | **Cập nhật:** `2026-12-30 06:32 UTC` | **Phán quyết:** **🟡 WARN_STANDARD_DRIFT**
-> **Repo kiểm định:** [`100048777766367/retina`](https://github.com/100048777766367/retina) (`@72333bd`)
+> **Hợp đồng:** `bodhi.review.v2` | **Kỷ nguyên:** `#5` | **Cập nhật:** `2026-12-30 16:07 UTC` | **Phán quyết:** **🟡 WARN_STANDARD_DRIFT**
+> **Repo kiểm định:** [`100048777766367/retina`](https://github.com/100048777766367/retina) (`@4622950`)
 
 ### Lỗi Nghiêm Trọng (`0`)
 - 🟢 Không có lỗi nghiêm trọng
